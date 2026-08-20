@@ -1,0 +1,30 @@
+node_modules/
+dist/
+build/
+.cache/
+.env*
+.vite/
+vite.config.*.timestamp-*
+*.tsbuildinfo
+*-debug.log*
+logs/
+*.log
+.claude-replay.*
+.tmp-*
+
+# Platform-managed agentplat state
+/.plugins/
+/.opencode-skills/
+
+# Figma Make internal folder
+.figma/
+
+# Raw background source files (component already copied to src/)
+Background/
+
+# Stray folders
+KARTHIK'S PORTFOLIO/
+
+# Editor / OS
+.DS_Store
+Thumbs.db
